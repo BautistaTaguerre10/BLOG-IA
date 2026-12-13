@@ -6,6 +6,7 @@ import { Plus, Search, Sparkles } from "lucide-react";
 import { AuthScreen } from "@/features/auth/components/auth-screen";
 import { AppHeader } from "@/components/layout/app-header";
 import { ResourceCard } from "@/features/resources/components/resource-card";
+import { QuickLinks } from "@/features/resources/components/quick-links";
 import { ResourceFilters } from "@/features/resources/components/resource-filters";
 import { ResourceModal } from "@/features/resources/components/resource-modal";
 import { ResourceStats } from "@/features/resources/components/resource-stats";
@@ -101,9 +102,6 @@ export default function ResourceApp() {
               <Sparkles size={15} /> Biblioteca inteligente
             </span>
             <h1>Hola, {displayName}.</h1>
-            <p>
-              Organizá, explorá y aprovechá mejor todo lo que aprendés sobre IA.
-            </p>
             <button
               className="button button-light mobile-add"
               onClick={() => openEditor()}
@@ -115,6 +113,8 @@ export default function ResourceApp() {
 
         <div className="content-wrap">
           <ResourceStats counts={library.counts} />
+
+          <QuickLinks />
 
           <section className="library" id="biblioteca">
             <div className="section-heading">
